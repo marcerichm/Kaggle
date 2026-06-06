@@ -223,6 +223,8 @@ __marimo__/
 
 # macOS
 .DS_Store
+.AppleDouble
+.LSOverride
 
 # Jupyter
 .ipynb_checkpoints/
@@ -246,6 +248,10 @@ __pycache__/
 *.h5
 *.pt
 *.pth
+*.onnx
 
 # VS Code
 .vscode/
+
+
+
