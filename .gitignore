@@ -216,3 +216,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+#-------------
+
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Competition data
+**/data/
+
+# Competition outputs
+**/submissions/
+
+# Saved models
+**/models/
+
+# Common ML artifacts
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# VS Code
+.vscode/
